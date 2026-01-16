@@ -1,0 +1,67 @@
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #DAEFCF;
+    padding: 0px 20px;
+    /* width: 100%; */
+    margin: 0%;
+    height: 60px;
+}
+.logo h1{
+    color: #64A138;
+}
+.loginbtn{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #64A138;
+    color: #f8f9fa;
+}
+.loginbtn:active{
+    background-color: #ffffff;
+    color: #64A138;
+}
+
+.navbar {
+    display: flex;
+    justify-content: left;
+    background-color: #f8f9fa;
+    margin-top: 0px; /*调整以匹配头部的高度*/
+    position: sticky;/*滑动时保持置顶*/
+    top:0%;/*若要置顶，这个不能少*/
+    height: 50px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* 可选阴影效果 */
+}
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+}
+.navbar li a{
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #64A138;
+    border-radius: 5px;
+}
+.navbar li a:hover{
+    background-color: #DAEFCF;
+}
+
+.Start {
+    
+    display: block;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    margin: 15% 0;
+}
+.Start a {
+    text-decoration: none;
+    color: #DCDC39;
+}
+.Start a:hover{
+    color: #64A138;
+}

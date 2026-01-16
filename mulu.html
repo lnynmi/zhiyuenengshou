@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="GBK">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/mulu.css">
+    <title>智阅助手</title>
+    <!-- <style>
+        body,.diffbtn,.gradebtn{
+            letter-spacing: 2px;
+        }
+    </style> -->
+</head>
+<body>
+    <div class="diff">
+        <h4>请选择你的难度：</h4>
+        <form id="diff">
+            <button class="diffbtn" onclick="Selectdiff('easy')">简单</button>
+            <button class="diffbtn" onclick="Selectdiff('medium')">中等</button>
+            <button class="diffbtn" onclick="Selectdiff('hard')">困难</button>
+            <script src="mulu_diff.js"></script>
+        </form>
+    </div>
+    <div class="grade">
+        <h4>请选择你的年级：</h4>
+        <form id="garde">
+            <button type="button" class="gradebtn" value="preschool">学前</button>
+            <button type="button" class="gradebtn" value="grade one">一年级</button>
+            <button type="button" class="gradebtn" value="grade two">二年级</button>
+            <button type="button" class="gradebtn" value="grade three">三年级</button>
+            <button type="button" class="gradebtn" value="grade four">四年级</button>
+            <button type="button" class="gradebtn" value="grade five">五年级</button>
+            <button type="button" class="gradebtn" value="grade six">六年级</button>
+            <script src="js/mulu_diff.js"></script>
+        </form>
+    </div>
+    <div class="action">
+        <button type="button" class="actionbtn" onclick="location.href='read.html'"><b>返回</b></button>
+        <button type="button" class="actionbtn" onclick="location.href='practise.html'"><b>确定</b></button>
+    </div>
+</body>
+</html>

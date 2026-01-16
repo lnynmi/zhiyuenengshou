@@ -1,0 +1,52 @@
+.question{
+    margin:20px;
+    padding:20px;
+}
+h2{
+    text-align: center;
+    color: #64A138;
+}
+
+#quizform{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.answerbtn{
+    display: block;
+    border: none;
+    border-radius: 5px;
+    background-color: #DAEFCF;
+    color:black;
+    margin-top: 2.5%;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.answerbtn:active{
+    background-color: #64A138;
+}
+
+.Action{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    margin-left: 30%;
+    margin-right: 30%;
+}
+.actionbtn{
+    padding-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #64A138;
+    color: white;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.actionbtn:active{
+    background-color: white;
+    color: #64A138;
+}

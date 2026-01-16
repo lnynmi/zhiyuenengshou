@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="GBK">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+<div class="form-container">
+    <form id="login" action="表单发送地址" method="post">
+        <legend>个人信息</legend>
+        <label for="name">姓名:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="gender">性别:</label>
+        <select id="gender" name="gender">
+            <option value="male">男</option>
+            <option value="female">女</option>
+        </select>
+
+        <label for="grade">年级:</label>
+        <select id="grade" name="grade">
+            <option value="preschool">学前</option>
+            <option value="grade one">一年级</option>
+            <option value="grade two">二年级</option>
+            <option value="grade three">三年级</option>
+            <option value="grade four">四年级</option>
+            <option value="grade five">五年级</option>
+            <option value="grade six">六年级</option>
+        </select>
+
+        <label for="phone">电话号码:</label>
+        <input type="text" id="phone" name="phone" required>
+
+        <label for="password">密码:</label>
+        <input type="password" id="password" name="password" required>
+
+        <button id="login-btn" type="submit">注册</button>
+        <script src="js\forms.js"></script>
+    </form>
+    <a  id="a" href="login.html">已有账号，快去登录吧</a>
+</div>
+</body>
